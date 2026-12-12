@@ -1,0 +1,6 @@
+# PATH Guard configuration
+[path_guard]
+warn_missing = true
+strict = false
+quiet = false
+raw = false
