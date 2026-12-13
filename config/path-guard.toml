@@ -4,3 +4,4 @@ warn_missing = true
 strict = false
 quiet = false
 raw = false
+ignore_missing = "/opt/legacy-toolchain:/snap/old"
